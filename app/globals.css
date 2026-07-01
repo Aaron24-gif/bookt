@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000;
+  color: #FFFFFF;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Center everything by default */
+main, section, div {
+  text-align: center;
+}
+
+/* Reset for specific elements that should be left-aligned */
+ul, li {
+  text-align: left;
+}
